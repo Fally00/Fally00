@@ -1,15 +1,7 @@
-<div align="center">
-
-# Fally ( Rayan )
-
-**`Systems Security · OS-Level Defense · AI-Driven Detection`**
-
-*"If you can't see the system, you can't secure it."*
-
-[![GitHub followers](https://img.shields.io/github/followers/Fally00?style=flat&color=1F3864&labelColor=0d1117&label=followers)](https://github.com/Fally00)
-[![Profile views](https://komarev.com/ghpvc/?username=Fally00&style=flat&color=1F3864&label=profile+views)](https://github.com/Fally00)
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=fally00&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=fally00&mode=dark&v=2026-11-11" width="100%" alt="About rayo: CyberSecurity Student · HUE University" />
+</picture>
 
 ---
 
@@ -50,14 +42,10 @@ Currently engineering **ARC OS** — a lightweight, developer-first OS with an a
 
 ## What I'm Building
 
-| Project | Description | Stack | Status |
-|--------|-------------|-------|--------|
-| [**ARC OS**](https://github.com/Fally00) | Lightweight custom OS with AI monitoring core (SIT) and autonomous defense layer (Aurora) | `C++` `Systems Architecture` | 🔨 In Development |
-| [**CoreX**](https://github.com/Fally00/Corex) | Full-stack inventory management web app — roles, users, shipping sector, Docker deployment | `React` `Django` `Docker` | 🔨 Frontend Rework |
-| [**WMS-X**](https://github.com/Fally00/WMS-X) | Full-stack desktop warehouse management system — Qt6 GUI + CLI sharing one SQLite DB | `C++17` `Qt6` `SQLite` | ✅ Released v2.0.0 |
-| [**SIT**](https://github.com/Fally00/SIT) | Cross-platform system insight toolkit — real-time hardware & OS metrics on Linux & Windows | `C++17` `Linux` `Windows` | ✅ Active |
-| [**SIT-ML Core**](https://github.com/Fally00/SIT-ML-core) | AI resource monitor — LSTM prediction, Isolation Forest anomaly detection, RF classification | `Python` `scikit-learn` `Streamlit` | ✅ Complete |
-| [**Numerical Methods Calc**](https://github.com/Fally00/Numerical-Methods-Calculator) | 10-method numerical solver with step-by-step breakdowns and iteration tables | `Python` `Flask` `NumPy` | ✅ Complete |
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fally00"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=fally00&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=fally00&mode=dark&v=2026-11-11" width="100%" alt="rayo's repositories as a metro map, one line per language" />
+</picture></a>
 
 ---
 
