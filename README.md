@@ -62,17 +62,8 @@ Currently engineering **ARC OS** — a lightweight, developer-first OS with an a
 
 ## GitHub Stats
 
-<div align="center">
-
-![Fally's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Fally00&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=1F6EBF&icon_color=1F6EBF&text_color=c9d1d9)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Fally00&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=1F6EBF&text_color=c9d1d9)
-
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=fally00&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F180049705%3Fu%3Dd727fa2d74d34603974ddb47d39bcf0f3214e443%26v%3D4" alt="fally00 stats visual" />
+</p>
 
 ---
-
-<div align="center">
-
-*Building from the kernel up.*
-
-</div>
