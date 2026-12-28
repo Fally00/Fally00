@@ -10,7 +10,7 @@
 I build software that understands and protects the system it runs on.
 Low-level by choice. Security by purpose. AI where it actually matters.
 
-Second-year Cybersecurity student at **Horus University** — but the real curriculum is the repos.
+Cybersecurity student at **Horus University** — but the real curriculum is the repos.
 Every skill I have was built by shipping something real, not sitting through a course.
 
 Currently engineering **ARC OS** — a lightweight, developer-first OS with an adaptive AI core (**SIT**) and an autonomous defense layer (**Aurora**) built in from the ground up.
